@@ -1,4 +1,5 @@
 # Projeto Sistema de Cobrança Por Mensagem de Whatsapp.
+Projeto de exemplo da disciplina de Análise do Projeto De Sistemas.
 # Equipe
 | Nome | Função | Responsabilidade |
 | ---  | ---    | ---              |

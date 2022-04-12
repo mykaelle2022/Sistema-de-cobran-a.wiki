@@ -18,3 +18,5 @@ Esse documento descreve os detalhes sobre as características do Sistema de Cobr
 | O que afeta|                                  |
 | Impacto    |                                  |
 | Uma boa solução seria|                        |
+### 2.3 Introdução de posição do produto 
+| Para | o 
